@@ -1,0 +1,80 @@
+==============================
+📘 ARRAY NOTES (SHORT DEFINITIONS)
+==============================
+
+PRIMITIVE ARRAY 
+
+int[] array = {13,4,5,66,7,4}
+
+OBJECT ARRAY
+
+
+String[] arr1 = new String(3);
+
+arr1[0]="str1";
+arr1[1]="str2";
+arr1[2]="str3";
+
+
+📌 ARRAY TYPES:
+
+1. One-Dimensional Array (1D):
+   - A linear list of elements.
+   - Example: int[] arr = {1, 2, 3};
+
+2. Two-Dimensional Array (2D):
+   - An array of arrays (matrix form).
+   - Example: int[][] matrix = {{1, 2}, {3, 4}};
+
+3. Multi-Dimensional Array:
+   - Arrays with more than 2 dimensions.
+   - Used in advanced programs (e.g., 3D data).
+
+4. Jagged Array:
+   - An array of arrays with different lengths.
+   - Example: int[][] jagged = new int[2][];
+
+------------------------------
+
+🔁 ARRAY TRAVERSAL TYPES:
+
+1. Forward Traversal:
+   - From first to last element.
+   - Example: for (int i = 0; i < arr.length; i++)
+
+2. Reverse Traversal:
+   - From last to first element.
+   - Example: for (int i = arr.length - 1; i >= 0; i--)
+
+3. For-Each Traversal:
+   - Easy way to read all elements.
+   - Example: for (int num : arr)
+
+------------------------------
+
+➕ ARRAY INSERTION:
+
+- Add element at specific index.
+- May require shifting elements to the right.
+- In fixed-size arrays, you might need a new array.
+
+------------------------------
+
+➖ ARRAY DELETION:
+
+- Remove element from a specific index.
+- Shift remaining elements to the left.
+- Last index may be left unused or set to 0.
+
+------------------------------
+
+🔍 ARRAY SEARCH:
+
+1. Linear Search:
+   - Check each element one by one.
+   - Time Complexity: O(n)
+
+2. Binary Search:
+   - Works only on sorted arrays.
+   - Divide and search (like guess the number).
+   - Time Complexity: O(log n)
